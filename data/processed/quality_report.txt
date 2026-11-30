@@ -1,0 +1,12 @@
+Отчётов: 93 | месяцев в панели: 105 (2018-01 … 2026-09)
+quality
+confirmed    4753
+single        591
+missing       253
+conflict        2
+YoY сверка: 4254 строк, |Δ|≤0.2 п.п. у 95.7%
+
+Конфликты (первые 15):
+ district zone  period  price_amd_m2  n_reports  n_valid  n_agree   spread  quality
+     Avan    7 2020-06      300000.0          3        2        1 0.016667 conflict
+Davtashen    5 2023-04      420100.0          2        2        1 0.102119 conflict

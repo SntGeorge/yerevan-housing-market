@@ -1,0 +1,12 @@
+data/raw/
+__pycache__/
+.DS_Store
+*.pbix.bak
+data/cadastre/pdf/
+data/cadastre/*.pdf
+.venv/
+data/macro/raw/
+pdfs/
+# эксперимент с list.am (сайт закрыт от ботов) — не публикуем
+scraper/listam_rent.py
+tests/
